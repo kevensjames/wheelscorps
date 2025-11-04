@@ -1,0 +1,10 @@
+{
+  "description": "My personal website hosted on Netlify.",
+  "repo": "https://github.com/kevensjames/JHON.WHEELER",
+  "owner": {
+    "username": "Kevensjames"
+  },
+  "record": {
+    "CNAME": "WHEELLSCORPS.netlify.app"
+  }
+}
